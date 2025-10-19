@@ -1,0 +1,8 @@
+public class HelloWorld {
+    public static void main (String[] args) {
+        System.out.println("Hallo testi")
+    }
+}
+git remote add origin https://github.com/tessaefl/test123.git
+git branch -M main
+git push -u origin main
